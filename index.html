@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Janala</title>
+    <!-- link daisy ui -->
+     <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<script src="./scripts/index.js" defer></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+    .active{
+        color: white;
+        background: #422AD5;
+    }
+</style>
+</head>
+<body>
+    <!-- header -->
+    <header id="navbarSection" class=" bg-[#f5f2f2] border-b-2 border-gray-300 sticky top-0">
+        <nav class="max-w-11/12 mx-auto flex items-center justify-between py-4">
+            <div class="flex items-center justify-start">
+                <h3 class="text-md font-bold">English</h3>
+                <img src="./assets/logo.png" alt="logo">
+                <h3 class="text-md font-bold">জানালা</h3>
+            </div>
+            <div class="flex items-center gap-5">
+                <button id="faq-btn" class="btn btn-sm text-[16px] font-bold flex items-center justify-center gap-2 text-[#422AD5] border border-[#422AD5] hover:bg-[#422AD5] hover:text-white">
+                <i class="fa-solid fa-circle-question"></i>
+                FAQ
+                </button>
+                <button id="learn-btn" class="btn btn-sm text-[16px] font-bold flex items-center justify-center gap-2 text-[#422AD5] border border-[#422AD5] hover:bg-[#422AD5] hover:text-white">
+                <i class="fa-solid fa-book-open"></i>
+                Learn
+                </button>
+                <button id="logout-btn" class="btn btn-sm text-[16px] font-bold flex items-center justify-center gap-2 text-[#422AD5] border border-[#422AD5] hover:bg-[#422AD5] hover:text-white">
+                <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                Logout
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+    <!-- login window -->
+     <section id="login-section" class="">
+        <div class="container mx-auto flex items-center justify-center">
+            <!-- text div -->
+            <div class="flex-1">
+                <h1 class="font-roboto text-5xl font-bold"><span class="text-[#00BCFF]">English</span> is Easy!!</h1>
+                <p class="text-2xl my-5">আজ থেকেই আপনার ভাষা শেখার যাত্রা শুরু করুন। আপনি যদি নতুন হন অথবা
+                আপনার দক্ষতা বাড়াতে চান, আমাদের Interactive Lessons আপনাকে নিয়ে
+                যাবে অন্য একটি Level এ</p>
+
+                <!-- form -->
+                 <form class="flex flex-col items-start justify-center space-y-3">
+                    <input id="userName" type="text" placeholder="Enter you name" class="input" />
+                    <input id="userPass" type="password" placeholder="Enter login code (123456)" class="input" />
+                    <button id="loginBtn" class="btn btn-outline border-[#00BCFF] text-[#00BCFF] hover:text-white btn-primary hover:bg-[#00BCFF]">Get Started</button>
+                 </form>
+            </div>
+            <!-- photo div -->
+             <div class="flex-1">
+                <img src="./assets/hero-student.png" alt="Student Image">
+             </div>
+        </div>
+     </section>
+
+     <!-- lesson window start -->
+     <section id="learnSection" class="mt-10 hidden">
+        <div class="max-w-11/12 mx-auto">
+            <h2 class="text-4xl font-bold text-center"><span class="text-[#00BCFF]">Let's</span> Learn Vocabularies</h2>
+
+            <!-- lesson button -->
+             <div id="lesson-btn-container" class="flex items-center justify-center gap-5 py-10"></div>
+
+             <!-- lesson container -->
+
+             <div id="lesson-container" class="bg-[#F1F5F9] rounded-xl py-6 px-4 grid grid-cols-4 gap-4">
+             </div>
+        </div>
+     </section>
+
+     <!-- modal -->
+    <dialog id="wordDetails" class="modal">
+        <div class="modal-box">
+            <div id="content-container">
+
+            </div>
+            <div class="w-full">
+            <form method="dialog" class="">
+                <button class="btn btn-primary">Complete Learning</button>
+            </form>
+            </div>
+        </div>
+    </dialog>
+
+
+
+     <!-- lesson window ends -->
+    </main>
+
+     <footer class="border-t-3 mt-20 border-[#FFEBEB]">
+        <div class="max-w-11/12  mx-auto py-25 flex items-center justify-between">
+            <div class="space-y-2">
+                <div class="flex items-center justify-start">
+                    <h3 class="text-md font-bold">English</h3>
+                    <img src="./assets/logo.png" alt="logo">
+                    <h3 class="text-md font-bold">জানালা</h3>
+
+                </div>
+                <p class="text-lg">ইংরেজি শিখুন সহজে</p>
+                <p class="text-md">Providing ED-Tech Applications since 2025</p>
+            </div>
+
+            <div>
+                <p class="text-sm font-semibold mb-3">Follow Us</p>
+                <div class="flex items-center gap-4">
+                    <a href="#" target="_blank"><img src="./assets/fb-thumb.png" alt="icon"></a>
+                    <a href="#" target="_blank"><img src="./assets/instagram-thumb.png" alt="icon"></a>
+                    <a href="#" target="_blank"><img src="./assets/youtube-thumb.png" alt="icon"></a>
+                    <a href="#" target="_blank"><img src="./assets/github-thumb.png" alt="icon"></a>
+                </div>
+            </div>
+        </div>
+     </footer>
+</body>
+</html>
